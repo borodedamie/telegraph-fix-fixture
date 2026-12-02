@@ -2,8 +2,7 @@ name: Telegraph dependency updates
 
 on:
   push:
-    branches: [main]
-    paths: ['**/package.json', '**/package-lock.json', '**/requirements*.txt', 'requirements/**']
+    branches: [test/pypi-7314]
   workflow_dispatch:
 
 concurrency:
@@ -28,7 +27,8 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 24
-      - uses: borodedamie/telegraph-pr-agent@v1
+      # Live test of PyPI answers from miner 7314 (telegraph-pr-agent branch bot/pypi-answers-from-7314)
+      - uses: borodedamie/telegraph-pr-agent@b4cdc0e653f8ac8d3775d785fab58000e110ca10
         with:
           monthly-budget-usdc: ${{ vars.MONTHLY_BUDGET_USDC }}
         env:
