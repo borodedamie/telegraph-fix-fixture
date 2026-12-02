@@ -27,8 +27,8 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 24
-      # Live test of PyPI answers from miner 7314 (telegraph-pr-agent branch bot/pypi-answers-from-7314)
-      - uses: borodedamie/telegraph-pr-agent@e4e8a5cac6bdac14c64312e82d5bb4360d478baf
+      # Live check that installations on @v1 reach our miner (5083) after the renumbering
+      - uses: borodedamie/telegraph-pr-agent@v1
         with:
           monthly-budget-usdc: ${{ vars.MONTHLY_BUDGET_USDC }}
         env:

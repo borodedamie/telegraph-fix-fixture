@@ -1,0 +1,8 @@
+{
+  "name": "telegraph-v1-npm-check",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "zod": "3.24.0"
+  }
+}
