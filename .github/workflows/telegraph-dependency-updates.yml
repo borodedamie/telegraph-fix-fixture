@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: 24
       # Live test of PyPI answers from miner 7314 (telegraph-pr-agent branch bot/pypi-answers-from-7314)
-      - uses: borodedamie/telegraph-pr-agent@c5bb0f60a12b60a47e23537524e10157990ebc20
+      - uses: borodedamie/telegraph-pr-agent@e4e8a5cac6bdac14c64312e82d5bb4360d478baf
         with:
           monthly-budget-usdc: ${{ vars.MONTHLY_BUDGET_USDC }}
         env:
